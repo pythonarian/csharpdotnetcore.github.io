@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Asiful Kabir | Business Analyst, Python &amp; Data Educator</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Business Analyst at FDIC and adjunct faculty member focused on Python, data analysis, business intelligence, agentic AI and teaching.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#140a26;--fg:#fff;--muted:#c7b8e6;--line:#3a2366;--ac:#ff6ec7;--ac2:#ffb86b;--r:24px;--hf:'Space Grotesk',Inter,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--fg);line-height:1.6;background:radial-gradient(circle at 85% 0,#3b1a73 0,transparent 45%),radial-gradient(circle at 0 35%,#5c1a52 0,transparent 40%),var(--bg);background-attachment:fixed}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(20,10,38,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+nav b{font-family:var(--hf);font-size:20px}
+nav span a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:22px}
+nav span a:hover{color:#fff}
+.hero{padding:90px 0 40px}
+.tag{display:inline-block;font-size:13px;color:var(--ac2);border:1px solid var(--line);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+h1{font-family:var(--hf);font-size:clamp(36px,6.5vw,64px);line-height:1.05;margin:0 0 20px;max-width:900px}
+.g{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:19px;max-width:720px;margin:0 0 30px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;background:linear-gradient(90deg,var(--ac),var(--ac2));color:#240a3a;font-weight:700;text-decoration:none;margin:0 10px 10px 0}
+.btn.ghost{background:none;border:1px solid var(--line);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:50px}
+.card,.stat{background:linear-gradient(160deg,#2b1650,#1b0e35);border:1px solid var(--line);border-radius:var(--r)}
+.stat{padding:20px 22px}
+.stat b{display:block;font-family:var(--hf);font-size:34px}
+.stat span{color:var(--muted);font-size:14px}
+section{padding-top:70px}
+h2{font-family:var(--hf);font-size:32px;margin:0 0 24px}
+.about{color:var(--muted);font-size:17px;max-width:820px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.grid.w{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{padding:26px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--ac)}
+.card h3{font-family:var(--hf);margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card .ic{font-size:28px;margin-bottom:10px}
+.card h4{margin:14px 0 8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ac2)}
+.card a.lnk{display:inline-block;margin-top:12px;color:var(--ac);font-weight:600;font-size:14px;text-decoration:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{font-size:13px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--line)}
+.chips.dim span{color:var(--muted)}
+.tl{position:relative;padding-left:30px;border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;margin-bottom:22px}
+.job:before{content:"";position:absolute;left:-39px;top:30px;width:16px;height:16px;border-radius:50%;background:linear-gradient(90deg,var(--ac),var(--ac2));box-shadow:0 0 0 5px var(--bg)}
+.job .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.job h3{margin:0;font-family:var(--hf);font-size:21px}
+.co{color:var(--ac2);font-weight:600}
+.date{font-size:13px;color:var(--muted);border:1px solid var(--line);padding:4px 12px;border-radius:999px;white-space:nowrap}
+.job ul{margin:14px 0 0;padding-left:20px;color:var(--muted);font-size:15px}
+.job li{margin-bottom:6px}
+.job li b{color:#fff;font-weight:600}
+.job ul ul{margin-top:6px}
+.contact{margin-top:80px;padding:56px 26px;text-align:center;border-radius:36px;background:linear-gradient(120deg,var(--ac),var(--ac2));color:#240a3a}
+.contact h2{margin-bottom:10px}
+.contact p{margin:0 0 24px;color:#3b1a55;font-size:18px}
+.contact .btn{background:#240a3a;color:#fff}
+.contact .btn.ghost{background:none;border:2px solid #240a3a;color:#240a3a}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:40px 0}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.feat{padding:40px;border-radius:32px;background:linear-gradient(160deg,#2b1650,#1b0e35);border:2px solid var(--ac);box-shadow:0 25px 80px -30px var(--ac)}
+.feat h2{margin:14px 0 8px}
+.feat .co{margin:0 0 22px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badges span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px;background:linear-gradient(90deg,var(--ac),var(--ac2));color:#240a3a}
+.fstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:22px}
+.fstats div{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:18px;padding:14px 18px}
+.fstats b{display:block;font-family:var(--hf);font-size:20px}
+.fstats span{font-size:13px;color:var(--muted)}
+.feat ul{margin:0;padding-left:20px;color:var(--muted);font-size:15px}
+.feat li{margin-bottom:7px}
+.cert{position:relative}
+.pill{position:absolute;top:18px;right:18px;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;background:linear-gradient(90deg,var(--ac),var(--ac2));color:#240a3a}
+.pill.live{background:none;border:1px solid var(--ac2);color:var(--ac2)}
+.port{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.port .btn{margin:0}
+@media(max-width:760px){nav span a:not(:last-child){display:none}.hero{padding-top:50px}.tl{padding-left:20px}.feat{padding:26px}.job:before{left:-29px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>Asiful Kabir</b><span><a href="#nasa">NASA &amp; Boeing</a><a href="#certs">Certifications</a><a href="#portfolio">E-portfolio</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a><a href="#skills">Skills</a><a href="#contact">Contact</a></span></div></nav>
+
+<div class="wrap">
+
+<header class="hero">
+<span class="tag">Python · Data &amp; BI · Agentic AI · Teaching</span>
+<h1>Turning data into insight, and <span class="g">Python, data and AI</span> into skills.</h1>
+<p class="lead">Business Analyst at the FDIC building automated reporting and BI solutions, adjunct faculty teaching SQL, Python and Data Analysis, and a contributor to NASA's International Space Station payload software testing.</p>
+<a class="btn" href="https://www.mygreatlearning.com/eportfolio/asiful-kabir" target="_blank" rel="noopener">View my e-portfolio</a><a class="btn ghost" href="#nasa">NASA &amp; Boeing</a><a class="btn ghost" href="#contact">Get in touch</a>
+<div class="stats">
+<div class="stat"><b>25</b><span>years in software, since 2001</span></div>
+<div class="stat"><b>MIT</b><span>Applied AI &amp; Data Science program</span></div>
+<div class="stat"><b>3</b><span>institutions taught at</span></div>
+<div class="stat"><b>5</b><span>database platforms</span></div>
+</div>
+</header>
+
+<section id="about" class="rv">
+<h2>About me</h2>
+<p class="about">Over a long career, I have excelled in translating abstract concepts into pragmatic solutions and bringing ambitious visions to life, across FinTech, Healthcare, aerospace, multinational technology companies, government and Education.</p>
+<p class="about">Today I work as a Business Analyst in Management Reporting at the FDIC, designing automated analytical and reporting solutions, and I teach SQL, Python and Data Analysis as adjunct faculty at WakeTech Community College. I have completed MIT Professional Education's Applied AI and Data Science Program and am currently pursuing Agentic AI and Advanced Agentic AI at Johns Hopkins University, with a keen interest in automation, data engineering and data science.</p>
+</section>
+
+<section id="focus" class="rv">
+<h2>Focus areas</h2>
+<div class="grid">
+<div class="card"><div class="ic">🐍</div><h3>Python &amp; Data</h3><p>Python with Pandas, NumPy and Matplotlib, plus Flask and Django for web applications and TKinter for desktop tools.</p></div>
+<div class="card"><div class="ic">📊</div><h3>BI &amp; Reporting</h3><p>Automated reports, dashboards and trend analysis using PowerBI, Microsoft Power Platform, Oracle APEX and SQL.</p></div>
+<div class="card"><div class="ic">🤖</div><h3>Agentic AI &amp; Data Science</h3><p>MIT Professional Education's Applied AI and Data Science Program, with Agentic AI studies underway at Johns Hopkins University.</p></div>
+<div class="card"><div class="ic">🎓</div><h3>Teaching</h3><p>College instructor in SQL, Python, data analysis, databases, operating systems and programming.</p></div>
+</div>
+</section>
+
+<section id="nasa" class="rv">
+<div class="feat">
+<div class="badges"><span>🚀 NASA</span><span>Boeing</span><span>International Space Station</span></div>
+<h2>Supporting NASA's International Space Station software</h2>
+<p class="co">Software Test Engineer · Barrios Technology, contractor for Boeing · Marshall Space Flight Center, Huntsville, AL · Jan 2024 – Apr 2024</p>
+<div class="fstats"><div><b>ISS</b><span>Payload Flight &amp; Ground software releases</span></div><div><b>Mission-critical</b><span>on-orbit operations</span></div><div><b>Formal</b><span>test reviews (TORR / TRR)</span></div></div>
+<ul>
+<li>Worked as a contractor for Boeing on NASA's International Space Station (ISS) Payload Software team at Marshall Space Flight Center (MSFC).</li>
+<li>Contributed to integration and conducted formal testing of Payload Flight and Ground software releases essential for mission-critical on-orbit operations.</li>
+<li>Authored and executed test procedures tailored for a simulated ISS environment.</li>
+<li>Participated in Test Open Records Reviews (TORRs) and Test Readiness Reviews (TRRs), ensuring readiness for testing phases.</li>
+<li>Maintained and audited process documentation for accuracy and compliance with established standards.</li>
+<li>Reviewed release test reports and findings, and took part in peer reviews of release products.</li>
+<li>Documented discrepancies and problems, supporting efficient issue resolution and process improvement.</li>
+</ul>
+</div>
+</section>
+
+<section id="certs" class="rv">
+<h2>Certifications &amp; AI credentials</h2>
+<div class="grid w">
+<div class="card cert"><span class="pill">Completed</span><div class="ic">🎓</div><h3>Applied AI and Data Science Program</h3><p class="co">MIT Professional Education</p><a class="lnk" href="https://credentials.professional.mit.edu/75324f67-e044-4ff6-b1c9-eb73684ccdd8" target="_blank" rel="noopener">Verify credential →</a></div>
+<div class="card cert"><span class="pill live">In progress</span><div class="ic">🤖</div><h3>Agentic AI &amp; Advanced Agentic AI</h3><p class="co">Johns Hopkins University</p><p style="margin-top:8px">Currently pursuing the Certificate Program in Agentic AI and Advanced Agentic AI.</p></div>
+</div>
+</section>
+
+<section id="portfolio" class="rv">
+<h2>E-portfolio</h2>
+<div class="card port"><div><h3>See my work</h3><p>Projects and hands-on work from the MIT Professional Education Applied AI and Data Science Program, collected in my Great Learning e-portfolio.</p></div><a class="btn" href="https://www.mygreatlearning.com/eportfolio/asiful-kabir" target="_blank" rel="noopener">Open e-portfolio →</a></div>
+</section>
+
+<section id="experience" class="rv">
+<h2>Experience</h2>
+<div class="tl">
+
+<div class="job card"><div class="top"><div><h3>Business Analyst (Management Reporting)</h3><span class="co">FDIC · Washington, DC</span></div><span class="date">May 2024 – Present</span></div>
+<ul>
+<li><b>Automated analytical solutions:</b> designed and implemented medium-sized automated business analysis and reporting applications for Risk Management Supervision (RMS), contributing to enterprise-wide automated solutions.</li>
+<li><b>Enterprise-wide reporting:</b> delivered consolidated management reporting across structured and unstructured data, providing insights through trend analysis and structured management information.</li>
+<li><b>On-demand business intelligence:</b> built and deployed parameter-driven reports, dashboards, charts and graphs accessible via the intranet to support data-driven decision-making.</li>
+<li><b>Requirements and design:</b> partnered with RMS business analysts and end users to gather, refine and document reporting requirements and functional specifications.</li>
+<li><b>Full lifecycle delivery:</b> managed projects from initiation to implementation, covering data and reporting requirements, system design and software solutions.</li>
+<li><b>BI leadership:</b> served as client-side Project Manager for RMS-led application development, working with DIT Project Managers, Data Analysts and Database Administrators on database changes and BI systems.</li>
+</ul></div>
+
+<div class="job card"><div class="top"><div><h3>Senior Software Developer – Test</h3><span class="co">Charles Schwab Inc. · Raleigh, NC</span></div><span class="date">Aug 2015 – Jan 2024</span></div>
+<ul>
+<li>Designed and maintained automation scripts in C#.Net, PowerShell and JavaScript, and enhanced an unattended testing framework used by project teams.</li>
+<li>Worked with Docker, Kafka, Pivotal Cloud Foundry, RabbitMQ, Aerospike and MongoDB on platforms including the TD AmeriTrade Migration, Schwab Performance Reporting and Schwab Intelligent Portfolio.</li>
+<li>Managed CI/CD builds and deployments using Bitbucket, Bamboo, Harness and GitLab.</li>
+<li>Provided leadership, training and guidance in an Agile environment with Product Development, Architects and cross-functional teams.</li>
+</ul></div>
+
+<div class="job card"><div class="top"><div><h3>Earlier career</h3><span class="co">Engineering and management roles, 2005 – 2015</span></div></div>
+<ul>
+<li><b>Manager of Quality Assurance, MDLIVE, Inc.</b> (2014 – 2015): built and managed local and offshore teams, developed resource plans and budgets, and achieved a 60% reduction in contract pricing.</li>
+<li><b>Senior Staff Engineer, Dell Inc.</b> (2013 – 2014): established automation infrastructure and coding guidelines, and wrote PowerShell scripts to streamline environment setup.</li>
+<li><b>Senior Software Engineer, Emerson Electric</b> (2005 – 2013): led a global team of 7 engineers across three countries and developed in-house tools such as "Data Collection Sheet and MassPopulation".</li>
+</ul></div>
+
+</div>
+</section>
+
+<section id="teaching" class="rv">
+<h2>Teaching</h2>
+<div class="tl">
+<div class="job card"><div class="top"><div><h3>Adjunct Faculty Member</h3><span class="co">WakeTech Community College · Raleigh, NC</span></div><span class="date">Dec 2021 – Present</span></div>
+<ul><li>SQL Programming using MySQL</li><li>Software Development using Python</li><li>Data Analysis</li></ul></div>
+<div class="job card"><div class="top"><div><h3>Faculty Member &amp; Information Systems Specialist</h3><span class="co">Two universities · Dhaka, Bangladesh</span></div><span class="date">Aug 2001 – Sep 2005</span></div>
+<ul>
+<li>Instructed Graduate and Undergraduate-level courses:
+<ul><li>Introduction to Database Management Systems (utilizing Visual Basic and Oracle)</li><li>Advanced Database Management System (using Visual Basic and Oracle)</li><li>Operating Systems (with a focus on Linux)</li><li>Introduction to Programming using C</li></ul></li>
+<li>Supervised numerous undergraduate-level theses and project work.</li>
+<li>Designed a multi-tier database solution (Inventory Management System) using Visual Basic 6.0 and Oracle 9i, and developed a bilingual Library Management System.</li>
+<li>Established a LAN for a small business, from hardware selection and cabling to network setup and troubleshooting.</li>
+</ul></div>
+</div>
+</section>
+
+<section id="skills" class="rv">
+<h2>Skills</h2>
+<div class="grid w">
+<div class="card"><h3>Languages &amp; Libraries</h3>
+<h4>Python libraries</h4><div class="chips"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>PyTest</span></div>
+<h4>Languages</h4><div class="chips"><span>Python</span><span>SQL</span><span>PL/SQL</span><span>C#.Net</span><span>PowerFX</span><span>PowerShell</span><span>JavaScript</span><span>Bash</span></div>
+<h4>Also</h4><div class="chips dim"><span>Java</span><span>VB.Net</span><span>ASP.Net</span><span>C/C++</span><span>Pascal</span><span>COBOL</span><span>Fortran</span></div></div>
+<div class="card"><h3>Data, BI &amp; Databases</h3>
+<div class="chips"><span>PowerBI</span><span>Power Platform</span><span>PowerApps</span><span>Oracle APEX</span><span>Oracle RMAN</span><span>Erwin</span><span>Crystal Report</span><span>Toad</span></div>
+<h4>Databases</h4><div class="chips"><span>Oracle</span><span>MySQL</span><span>SQL Server</span><span>MongoDB</span><span>Aerospike</span></div></div>
+<div class="card"><h3>Web &amp; Applications</h3><div class="chips"><span>Flask</span><span>Django</span><span>REST Services</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>ASP.Net</span><span>PHP</span><span>TKinter</span><span>IIS</span><span>Apache</span></div></div>
+<div class="card"><h3>DevOps &amp; Tools</h3><div class="chips"><span>Docker</span><span>GitLab</span><span>Bamboo</span><span>Maven</span><span>Harness</span><span>Veracode</span><span>Pivotal Cloud Foundry</span><span>Kafka</span><span>RabbitMQ</span><span>Git</span><span>GitHub</span><span>Bitbucket</span><span>SVN</span><span>Visual Studio</span><span>Jira</span><span>Confluence</span><span>Microsoft Visio</span><span>Microsoft Project</span></div></div>
+<div class="card"><h3>Platforms &amp; Interests</h3><div class="chips"><span>Windows</span><span>Linux &amp; Unix</span><span>macOS</span><span>iOS</span><span>Android</span><span>Raspberry Pi</span></div>
+<h4>Keen interest in</h4><div class="chips dim"><span>Automation</span><span>Data Engineering</span><span>Data Science</span><span>IoT</span><span>Networking</span><span>Security</span></div></div>
+</div>
+</section>
+
+<section id="education" class="rv">
+<h2>Education, training &amp; publication</h2>
+<div class="grid w">
+<div class="card"><h3>Education</h3><h4>2001</h4><p>Master of Science (MS) in Computer Science, University of Madras, India</p><h4>1999</h4><p>Bachelor of Science (BS) in Computer Science, University of Madras, India</p></div>
+<div class="card"><h3>Other training</h3><div class="chips"><span>Oracle Certified Professional DBA (course completed)</span><span>C#, Python, Java, Visual Basic Programming</span><span>Advanced Linux Networking and ISP Setup</span></div></div>
+<div class="card"><h3>Publication</h3><p style="margin-top:12px">“Controlling Electronic Appliances via Phone and Web”, a paper submitted to the AIUB Journal.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Let's connect</h2>
+<p>Interested in Python, data analysis, business intelligence, AI or teaching? I'd love to hear from you.</p>
+<a class="btn" href="mailto:pythonarian@gmail.com,asificial@outlook.com">Email me</a><a class="btn ghost" href="https://www.mygreatlearning.com/eportfolio/asiful-kabir" target="_blank" rel="noopener">E-portfolio</a><a class="btn ghost" href="https://github.com/csharpdotnetcore">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/asifulkabir/" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</section>
+
+<footer>© 2026 Asiful Kabir</footer>
+</div>
+
+<script>
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
